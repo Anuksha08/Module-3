@@ -24,7 +24,8 @@ else:
     print(s, "is not a palindrome")
 ```
 ## Output
-<img width="981" height="467" alt="image" src="https://github.com/user-attachments/assets/8ea595ae-6597-410f-9021-75fd891b9bae" />
+<img width="981" height="450" alt="image" src="https://github.com/user-attachments/assets/a7f52c61-3599-4dcf-9834-0d3212e11c0b" />
+
 
 ## Result
 The code is executed successfully!!
